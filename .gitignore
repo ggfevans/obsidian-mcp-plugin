@@ -127,3 +127,6 @@ test-concurrent-sessions.js
 
 # Claude configuration directory
 .claude/
+
+# Git worktrees
+.worktrees/
